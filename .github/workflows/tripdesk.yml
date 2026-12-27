@@ -1,0 +1,35 @@
+name: Tahoe cloud dashboard
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: tahoe-public-conditions
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test collectors.test.mjs weather.test.mjs
+      - name: Refresh public data only
+        run: |
+          set -eu
+          if git ls-remote --exit-code --heads origin tripdesk-pages; then
+            git fetch origin tripdesk-pages
+            git worktree add --detach site FETCH_HEAD
+          else
+            git worktree add --detach site HEAD
+            git -C site switch --orphan tripdesk-pages
+          fi
+          node cloud.mjs
+          cd site
+          git add index.html conditions.json cache.gz .nojekyll
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Refresh public Tahoe conditions'
+          git push origin HEAD:refs/heads/tripdesk-pages
