@@ -54,8 +54,19 @@ function details(state) {
 }
 
 async function notify(title, message) {
-  const topic = process.env.NTFY_TOPIC || '';
-  if (!/^[A-Za-z0-9_-]{20,64}$/.test(topic)) throw new Error('NTFY_TOPIC must be a random 20–64 character topic');
+  const configured = (process.env.NTFY_TOPIC || '').trim();
+  let topic = configured;
+  // Accept either the raw topic name or a full https://ntfy.sh/<topic> URL.
+  try {
+    const parsed = new URL(configured);
+    if (parsed.protocol === 'https:' && parsed.hostname === 'ntfy.sh') {
+      const parts = parsed.pathname.split('/').filter(Boolean);
+      if (parts.length === 1) topic = parts[0];
+    }
+  } catch {}
+  if (!/^[A-Za-z0-9_-]{8,64}$/.test(topic)) {
+    throw new Error('NTFY_TOPIC must be a raw topic name or an ntfy.sh topic URL');
+  }
   const headers = { 'Content-Type': 'application/json' };
   if (process.env.NTFY_TOKEN) headers.Authorization = `Bearer ${process.env.NTFY_TOKEN}`;
   const response = await fetch('https://ntfy.sh', {
