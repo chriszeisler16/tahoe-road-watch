@@ -1,6 +1,6 @@
 {
-  "reportStamp": "2026-12-27 06:13:00",
-  "feedStamp": "2026-12-27 06:11:02",
+  "reportStamp": "2026-12-27 06:52:00",
+  "feedStamp": "2026-12-27 06:51:02",
   "East": {
     "blocked": false,
     "textBlocks": [],
@@ -524,5 +524,11 @@
       }
     ]
   },
-  "chp": []
+  "chp": [
+    {
+      "dispatch": "Truckee",
+      "text": "1183-Trfc Collision-Unkn Inj Gold Run I80 E / Sr20 Onr Dec 27 2026 6:30AM",
+      "key": "1183-trfc collision-unkn inj gold run i80 e / sr20 onr"
+    }
+  ]
 }
