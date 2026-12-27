@@ -1,6 +1,6 @@
 {
-  "reportStamp": "2026-12-26 22:30:00",
-  "feedStamp": "2026-12-26 22:29:02",
+  "reportStamp": "2026-12-26 22:37:00",
+  "feedStamp": "2026-12-26 22:35:02",
   "East": {
     "blocked": true,
     "textBlocks": [
@@ -13,8 +13,8 @@
         "status": "RC"
       },
       {
-        "id": "3-PLA-80-48.88-E-184",
-        "place": "Drum",
+        "id": "3-PLA-80-54.7-E-186a",
+        "place": "Nyack",
         "status": "RC"
       }
     ],
@@ -50,11 +50,6 @@
       {
         "id": "3-NEV-80-R058.99-E-187",
         "place": "Yuba Gap",
-        "status": "R-2"
-      },
-      {
-        "id": "3-PLA-80-50.7R-E-185",
-        "place": "Whitmore",
         "status": "R-2"
       },
       {
@@ -203,22 +198,22 @@
       {
         "id": "3-PLA-80-48.88-E-184",
         "place": "Drum",
-        "status": "RC"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-48.88-E-184a",
         "place": "Drum",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-50.7R-E-185",
         "place": "Whitmore",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-50.7R-E-185a",
         "place": "Whitmore",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-54.7-E-186",
@@ -228,7 +223,7 @@
       {
         "id": "3-PLA-80-54.7-E-186a",
         "place": "Nyack",
-        "status": "MAX"
+        "status": "RC"
       },
       {
         "id": "3-PLA-80-69.22-E-190",
@@ -317,11 +312,6 @@
       {
         "id": "3-PLA-80-69.01-W-202",
         "place": "Kingvale",
-        "status": "R-2"
-      },
-      {
-        "id": "3-PLA-80-R050.50L-W-206",
-        "place": "Drum (Whitmore)",
         "status": "R-2"
       },
       {
@@ -480,12 +470,12 @@
       {
         "id": "3-PLA-80-R050.50L-W-206",
         "place": "Drum (Whitmore)",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-R050.50L-W-206a",
         "place": "Drum (Whitmore)",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-R063.148-W-204",
