@@ -1,56 +1,33 @@
 {
-  "reportStamp": "2026-12-27 11:12:00",
-  "feedStamp": "2026-12-27 11:11:03",
+  "reportStamp": "2026-12-27 11:51:00",
+  "feedStamp": "2026-12-27 11:50:02",
   "East": {
     "blocked": false,
     "textBlocks": [],
     "pointBlocks": [],
-    "chains": [
-      "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from Nyack (Placer Co) to the Nevada State line (Nevada Co)"
-    ],
-    "restricted": [
-      {
-        "id": "3-NEV-80-13.5-E-192",
-        "place": "Truckee",
-        "status": "R-2"
-      },
-      {
-        "id": "3-NEV-80-22.4-E-193",
-        "place": "Boca",
-        "status": "R-2"
-      },
-      {
-        "id": "3-NEV-80-R009R-E-191",
-        "place": "DLI (Donner Lake Interchange)",
-        "status": "R-2"
-      },
-      {
-        "id": "3-PLA-80-69.22-E-190",
-        "place": "Kingvale",
-        "status": "R-2"
-      }
-    ],
+    "chains": [],
+    "restricted": [],
     "hazards": [],
     "points": [
       {
         "id": "3-NEV-80-13.5-E-192",
         "place": "Truckee",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-NEV-80-13.5-E-192a",
         "place": "Truckee",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-NEV-80-22.4-E-193",
         "place": "Boca",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-NEV-80-22.4-E-193a",
         "place": "Boca",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-NEV-80-27.2-E-194",
@@ -70,12 +47,12 @@
       {
         "id": "3-NEV-80-R009R-E-191",
         "place": "DLI (Donner Lake Interchange)",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-NEV-80-R009R-E-191a",
         "place": "DLI (Donner Lake Interchange)",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-NEV-80-R058.99-E-187",
@@ -180,12 +157,12 @@
       {
         "id": "3-PLA-80-69.22-E-190",
         "place": "Kingvale",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-69.22-E-190a",
         "place": "Kingvale",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-R063.3-E-188",
@@ -219,7 +196,7 @@
     "textBlocks": [],
     "pointBlocks": [],
     "chains": [
-      "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from Hirschdale Rd /in Truckee/ to 4.7 mi west of Kingvale (Placer Co)"
+      "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from Truckee (Nevada Co) to 4.7 mi west of Kingvale (Placer Co)"
     ],
     "restricted": [
       {
