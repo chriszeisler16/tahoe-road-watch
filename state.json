@@ -1,6 +1,6 @@
 {
-  "reportStamp": "2026-12-26 23:49:00",
-  "feedStamp": "2026-12-26 23:48:02",
+  "reportStamp": "2026-12-27 00:30:00",
+  "feedStamp": "2026-12-27 00:28:02",
   "East": {
     "blocked": true,
     "textBlocks": [
@@ -539,5 +539,11 @@
       }
     ]
   },
-  "chp": []
+  "chp": [
+    {
+      "dispatch": "Sacramento",
+      "text": "1183-Trfc Collision-Unkn Inj North Sac TRUXEL RD S ONR / I80 E Dec 27 2026 12:16AM",
+      "key": "1183-trfc collision-unkn inj north sac truxel rd s onr / i80 e"
+    }
+  ]
 }
