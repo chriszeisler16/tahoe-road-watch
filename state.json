@@ -1,6 +1,6 @@
 {
-  "reportStamp": "2026-12-27 08:39:00",
-  "feedStamp": "2026-12-27 08:37:02",
+  "reportStamp": "2026-12-27 09:14:00",
+  "feedStamp": "2026-12-27 09:12:03",
   "East": {
     "blocked": false,
     "textBlocks": [],
@@ -524,21 +524,5 @@
       }
     ]
   },
-  "chp": [
-    {
-      "dispatch": "Truckee",
-      "text": "SPINOUT Gold Run I80 E / Sr20 Onr Dec 27 2026 8:21AM",
-      "key": "spinout gold run i80 e / sr20 onr"
-    },
-    {
-      "dispatch": "Truckee",
-      "text": "SPINOUT Gold Run I80 E / Rainbow Rd Ofr Dec 27 2026 7:44AM",
-      "key": "spinout gold run i80 e / rainbow rd ofr"
-    },
-    {
-      "dispatch": "Truckee",
-      "text": "SPINOUT Gold Run I80 E / Sr20 Onr Dec 27 2026 6:30AM",
-      "key": "spinout gold run i80 e / sr20 onr"
-    }
-  ]
+  "chp": []
 }
