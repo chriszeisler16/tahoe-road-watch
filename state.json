@@ -1,6 +1,6 @@
 {
-  "reportStamp": "2026-12-27 09:50:00",
-  "feedStamp": "2026-12-27 09:49:02",
+  "reportStamp": "2026-12-27 10:22:00",
+  "feedStamp": "2026-12-27 10:21:02",
   "East": {
     "blocked": false,
     "textBlocks": [],
@@ -17,16 +17,6 @@
       {
         "id": "3-NEV-80-22.4-E-193",
         "place": "Boca",
-        "status": "R-2"
-      },
-      {
-        "id": "3-NEV-80-27.2-E-194",
-        "place": "Floriston On-ramp",
-        "status": "R-2"
-      },
-      {
-        "id": "3-NEV-80-R005.84L-E-251",
-        "place": "Castle Peak, (@ DRA Holding only)",
         "status": "R-2"
       },
       {
@@ -58,11 +48,6 @@
         "id": "3-PLA-80-R064.5R-E-189",
         "place": "Rainbow",
         "status": "R-2"
-      },
-      {
-        "id": "3-WAS-80-2.84-E-195",
-        "place": "CA / NV Stateline- Gold Ranch (End of Control)",
-        "status": "R-2"
       }
     ],
     "hazards": [],
@@ -90,17 +75,17 @@
       {
         "id": "3-NEV-80-27.2-E-194",
         "place": "Floriston On-ramp",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-NEV-80-27.2-E-194a",
         "place": "Floriston On-ramp",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-NEV-80-R005.84L-E-251",
         "place": "Castle Peak, (@ DRA Holding only)",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-NEV-80-R009R-E-191",
@@ -245,7 +230,7 @@
       {
         "id": "3-WAS-80-2.84-E-195",
         "place": "CA / NV Stateline- Gold Ranch (End of Control)",
-        "status": "R-2"
+        "status": "R-0"
       }
     ]
   },
@@ -256,7 +241,7 @@
     ],
     "pointBlocks": [],
     "chains": [
-      "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels Nevada State Line to 2.1 mi east of Baxter (Placer Co)"
+      "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from Hirschdale Rd /in Truckee/ to Nyack (Placer Co)"
     ],
     "restricted": [
       {
@@ -520,6 +505,11 @@
     ]
   },
   "chp": [
+    {
+      "dispatch": "Truckee",
+      "text": "CLOSURE-Closure of a Road Truckee I80 W / Scales Dec 27 2026 9:51AM",
+      "key": "closure-closure of a road truckee i80 w / scales"
+    },
     {
       "dispatch": "Sacramento",
       "text": "1183-Trfc Collision-Unkn Inj Auburn I80 E / Jeo Applegate Rd Dec 27 2026 9:45AM",
