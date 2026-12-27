@@ -1,6 +1,6 @@
 {
-  "reportStamp": "2026-12-27 09:14:00",
-  "feedStamp": "2026-12-27 09:12:03",
+  "reportStamp": "2026-12-27 09:50:00",
+  "feedStamp": "2026-12-27 09:49:02",
   "East": {
     "blocked": false,
     "textBlocks": [],
@@ -308,11 +308,6 @@
         "id": "3-PLA-80-R066.66-W-203",
         "place": "Rainbow",
         "status": "R-2"
-      },
-      {
-        "id": "3-WAS-80-1-W-196",
-        "place": "CA / NV Stateline - Gold Ranch",
-        "status": "VM"
       }
     ],
     "hazards": [],
@@ -485,7 +480,7 @@
       {
         "id": "3-WAS-80-1-W-196",
         "place": "CA / NV Stateline - Gold Ranch",
-        "status": "VM"
+        "status": "R-0"
       },
       {
         "id": "3-WAS-80-1-W-196a",
@@ -524,5 +519,11 @@
       }
     ]
   },
-  "chp": []
+  "chp": [
+    {
+      "dispatch": "Sacramento",
+      "text": "1183-Trfc Collision-Unkn Inj Auburn I80 E / Jeo Applegate Rd Dec 27 2026 9:45AM",
+      "key": "1183-trfc collision-unkn inj auburn i80 e / jeo applegate rd"
+    }
+  ]
 }
