@@ -1,0 +1,553 @@
+{
+  "reportStamp": "2026-12-26 22:26:00",
+  "feedStamp": "2026-12-26 22:25:02",
+  "East": {
+    "blocked": true,
+    "textBlocks": [
+      "Is closed to eastbound traffic at Colfax (Placer Co) - Due to spinouts"
+    ],
+    "pointBlocks": [
+      {
+        "id": "3-PLA-80-33.19-E-180",
+        "place": "Colfax",
+        "status": "RC"
+      },
+      {
+        "id": "3-PLA-80-48.88-E-184",
+        "place": "Drum",
+        "status": "RC"
+      }
+    ],
+    "chains": [
+      "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from 2.1 mi east of Baxter (Placer Co) to the Nevada State line (Nevada Co)"
+    ],
+    "restricted": [
+      {
+        "id": "3-NEV-80-13.5-E-192",
+        "place": "Truckee",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-22.4-E-193",
+        "place": "Boca",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-27.2-E-194",
+        "place": "Floriston On-ramp",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-R005.84L-E-251",
+        "place": "Castle Peak, (@ DRA Holding only)",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-R009R-E-191",
+        "place": "DLI (Donner Lake Interchange)",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-R058.99-E-187",
+        "place": "Yuba Gap",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-50.7R-E-185",
+        "place": "Whitmore",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-54.7-E-186",
+        "place": "Nyack",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-69.22-E-190",
+        "place": "Kingvale",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-R063.3-E-188",
+        "place": "Cisco Grove",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-R064.5R-E-189",
+        "place": "Rainbow",
+        "status": "R-2"
+      },
+      {
+        "id": "3-WAS-80-2.84-E-195",
+        "place": "CA / NV Stateline- Gold Ranch (End of Control)",
+        "status": "R-2"
+      }
+    ],
+    "hazards": [],
+    "points": [
+      {
+        "id": "3-NEV-80-13.5-E-192",
+        "place": "Truckee",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-13.5-E-192a",
+        "place": "Truckee",
+        "status": "MAX"
+      },
+      {
+        "id": "3-NEV-80-22.4-E-193",
+        "place": "Boca",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-22.4-E-193a",
+        "place": "Boca",
+        "status": "MAX"
+      },
+      {
+        "id": "3-NEV-80-27.2-E-194",
+        "place": "Floriston On-ramp",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-27.2-E-194a",
+        "place": "Floriston On-ramp",
+        "status": "MAX"
+      },
+      {
+        "id": "3-NEV-80-R005.84L-E-251",
+        "place": "Castle Peak, (@ DRA Holding only)",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-R009R-E-191",
+        "place": "DLI (Donner Lake Interchange)",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-R009R-E-191a",
+        "place": "DLI (Donner Lake Interchange)",
+        "status": "MAX"
+      },
+      {
+        "id": "3-NEV-80-R058.99-E-187",
+        "place": "Yuba Gap",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-R058.99-E-187a",
+        "place": "Yuba Gap",
+        "status": "MAX"
+      },
+      {
+        "id": "3-PLA-80-26.07-E-179",
+        "place": "Applegate",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-26.07-E-179a",
+        "place": "Applegate",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-26.07-E-179b",
+        "place": "Applegate",
+        "status": "TTA"
+      },
+      {
+        "id": "3-PLA-80-26.07-E-179c",
+        "place": "Applegate",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-33.19-E-180",
+        "place": "Colfax",
+        "status": "RC"
+      },
+      {
+        "id": "3-PLA-80-33.19-E-180a",
+        "place": "Colfax",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-41.3-E-181",
+        "place": "Gold Run",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-41.3-E-181a",
+        "place": "Gold Run",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-44.65-E-182",
+        "place": "Alta",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-44.65-E-182a",
+        "place": "Alta",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-46.8-E-183",
+        "place": "Baxter",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-46.8-E-183a",
+        "place": "Baxter",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-48.88-E-184",
+        "place": "Drum",
+        "status": "RC"
+      },
+      {
+        "id": "3-PLA-80-48.88-E-184a",
+        "place": "Drum",
+        "status": "MAX"
+      },
+      {
+        "id": "3-PLA-80-50.7R-E-185",
+        "place": "Whitmore",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-50.7R-E-185a",
+        "place": "Whitmore",
+        "status": "MAX"
+      },
+      {
+        "id": "3-PLA-80-54.7-E-186",
+        "place": "Nyack",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-54.7-E-186a",
+        "place": "Nyack",
+        "status": "MAX"
+      },
+      {
+        "id": "3-PLA-80-69.22-E-190",
+        "place": "Kingvale",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-69.22-E-190a",
+        "place": "Kingvale",
+        "status": "MAX"
+      },
+      {
+        "id": "3-PLA-80-R063.3-E-188",
+        "place": "Cisco Grove",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-R063.3-E-188a",
+        "place": "Cisco Grove",
+        "status": "MAX"
+      },
+      {
+        "id": "3-PLA-80-R064.5R-E-189",
+        "place": "Rainbow",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-R064.5R-E-189a",
+        "place": "Rainbow",
+        "status": "MAX"
+      },
+      {
+        "id": "3-WAS-80-2.84-E-195",
+        "place": "CA / NV Stateline- Gold Ranch (End of Control)",
+        "status": "R-2"
+      }
+    ]
+  },
+  "West": {
+    "blocked": true,
+    "textBlocks": [
+      "Is closed to westbound single drive axle tractor-semitrailers towing double trailers at 5 mi west of Reno /at Mogul/ (Washoe Co) - Due to snow - Single drive axle tractor-semitrailers towing double trailers are advised to use an alternate route",
+      "Is closed to westbound traffic at the Nevada State Line - Due to spinouts",
+      "Is closed to westbound traffic in Truckee (Nevada Co) - Due to spinouts"
+    ],
+    "pointBlocks": [],
+    "chains": [
+      "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels Nevada State Line to 2.1 mi east of Baxter (Placer Co)"
+    ],
+    "restricted": [
+      {
+        "id": "3-NEV-80-13.5-W-200",
+        "place": "Truckee",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-18.6-W-199",
+        "place": "Overland Trail - OTL Truck Screens",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-22.4-W-198",
+        "place": "Boca",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-27.13-W-197",
+        "place": "Floriston On-ramp",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-R009.68L-W-201",
+        "place": "DLI (Donner Lake Interchange)",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-R061.54L-W-250",
+        "place": "Eagle Lakes",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-54.55-W-205",
+        "place": "Nyack",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-69.01-W-202",
+        "place": "Kingvale",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-R050.50L-W-206",
+        "place": "Drum (Whitmore)",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-R063.148-W-204",
+        "place": "Cisco Grove",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-R066.66-W-203",
+        "place": "Rainbow",
+        "status": "R-2"
+      },
+      {
+        "id": "3-WAS-80-1-W-196",
+        "place": "CA / NV Stateline - Gold Ranch",
+        "status": "VM"
+      }
+    ],
+    "hazards": [],
+    "points": [
+      {
+        "id": "3-NEV-80-13.5-W-200",
+        "place": "Truckee",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-13.5-W-200a",
+        "place": "Truckee",
+        "status": "MAX"
+      },
+      {
+        "id": "3-NEV-80-18.6-W-199",
+        "place": "Overland Trail - OTL Truck Screens",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-18.6-W-199a",
+        "place": "Overland Trail - OTL Truck Screens",
+        "status": "MAX"
+      },
+      {
+        "id": "3-NEV-80-18.6-W-199b",
+        "place": "Overland Trail - OTL Truck Screens",
+        "status": "R-0"
+      },
+      {
+        "id": "3-NEV-80-18.6-W-199c",
+        "place": "Overland Trail - OTL Truck Screens",
+        "status": "R-0"
+      },
+      {
+        "id": "3-NEV-80-22.4-W-198",
+        "place": "Boca",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-22.4-W-198a",
+        "place": "Boca",
+        "status": "MAX"
+      },
+      {
+        "id": "3-NEV-80-27.13-W-197",
+        "place": "Floriston On-ramp",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-27.13-W-197a",
+        "place": "Floriston On-ramp",
+        "status": "MAX"
+      },
+      {
+        "id": "3-NEV-80-R009.68L-W-201",
+        "place": "DLI (Donner Lake Interchange)",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-R009.68L-W-201a",
+        "place": "DLI (Donner Lake Interchange)",
+        "status": "MAX"
+      },
+      {
+        "id": "3-NEV-80-R061.54L-W-250",
+        "place": "Eagle Lakes",
+        "status": "R-2"
+      },
+      {
+        "id": "3-NEV-80-R061.54L-W-250a",
+        "place": "Eagle Lakes",
+        "status": "MAX"
+      },
+      {
+        "id": "3-PLA-80-33.19-W-210",
+        "place": "Colfax",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-33.19-W-210a",
+        "place": "Colfax",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-41.3-W-209",
+        "place": "Gold Run",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-41.3-W-209a",
+        "place": "Gold Run",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-43.78-W-208",
+        "place": "Alta",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-43.78-W-208a",
+        "place": "Alta",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-46.9-W-207",
+        "place": "Baxter",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-46.9-W-207a",
+        "place": "Baxter",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-54.55-W-205",
+        "place": "Nyack",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-54.55-W-205a",
+        "place": "Nyack",
+        "status": "MAX"
+      },
+      {
+        "id": "3-PLA-80-69.01-W-202",
+        "place": "Kingvale",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-69.01-W-202a",
+        "place": "Kingvale",
+        "status": "MAX"
+      },
+      {
+        "id": "3-PLA-80-R026.2-W-211",
+        "place": "Applegate - End of Control",
+        "status": "R-0"
+      },
+      {
+        "id": "3-PLA-80-R050.50L-W-206",
+        "place": "Drum (Whitmore)",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-R050.50L-W-206a",
+        "place": "Drum (Whitmore)",
+        "status": "MAX"
+      },
+      {
+        "id": "3-PLA-80-R063.148-W-204",
+        "place": "Cisco Grove",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-R063.148-W-204a",
+        "place": "Cisco Grove",
+        "status": "MAX"
+      },
+      {
+        "id": "3-PLA-80-R066.66-W-203",
+        "place": "Rainbow",
+        "status": "R-2"
+      },
+      {
+        "id": "3-PLA-80-R066.66-W-203a",
+        "place": "Rainbow",
+        "status": "MAX"
+      },
+      {
+        "id": "3-WAS-80-1-W-196",
+        "place": "CA / NV Stateline - Gold Ranch",
+        "status": "VM"
+      },
+      {
+        "id": "3-WAS-80-1-W-196a",
+        "place": "CA / NV Stateline - Gold Ranch",
+        "status": "R-0"
+      },
+      {
+        "id": "3-WAS-80-1-W-196b",
+        "place": "CA / NV Stateline - Gold Ranch",
+        "status": "MAX"
+      },
+      {
+        "id": "3-WAS-80-1-W-196c",
+        "place": "CA / NV Stateline - Gold Ranch",
+        "status": "R-0"
+      },
+      {
+        "id": "3-WAS-80-6.2-W-264",
+        "place": "Mogul",
+        "status": "R-0"
+      },
+      {
+        "id": "3-WAS-80-6.2-W-264a",
+        "place": "Mogul",
+        "status": "R-0"
+      },
+      {
+        "id": "3-WAS-80-6.2-W-264b",
+        "place": "Mogul",
+        "status": "TTSD"
+      },
+      {
+        "id": "3-WAS-80-6.2-W-264c",
+        "place": "Mogul",
+        "status": "R-0"
+      }
+    ]
+  },
+  "chp": []
+}
