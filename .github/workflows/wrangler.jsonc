@@ -1,0 +1,12 @@
+{
+  "name": "tahoe-road-watch",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "triggers": {"crons": ["* * * * *"]},
+  "observability": {"enabled": true},
+  "d1_databases": [
+    {"binding": "DB", "database_name": "tahoe-road-watch", "database_id": "REPLACE_WITH_DATABASE_ID"}
+  ]
+}

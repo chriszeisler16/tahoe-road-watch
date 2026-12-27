@@ -1,0 +1,36 @@
+import {parseReport,parseFeed,snapshot,changes} from './worker.mjs';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const now=new Date('2026-12-27T04:58:30Z');
+const heading='<p>This highway information is the latest reported as of Saturday, December 26th, 2026 at 08:58 PM.</p><h3>I 80</h3><p><strong>[IN THE NORTHERN CALIFORNIA AREA &amp; SIERRA NEVADA]</strong><br />';
+const end='</p><p><strong>[BUSINESS 80 - CAPITAL CITY FREEWAY]</strong></p><hr/></main>';
+const open=heading+'No traffic restrictions are reported for this area.'+end;
+const closed=heading+'**For Eastbound Traffic: Is closed to eastbound traffic at Colfax - Due to spinouts</p><p>Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from Baxter to Truckee</p><p>**For Westbound Traffic: Is closed to westbound traffic in Truckee'+end;
+const mk=(east='R-0',west='R-0')=>({data:['East','West'].flatMap(d=>Array.from({length:15},(_,i)=>({cc:{index:d+i,recordTimestamp:{recordDate:'2026-12-26',recordTime:'20:58:00'},location:{route:'I-80',direction:d,locationName:d+i},statusData:{status:i===0?(d==='East'?east:west):'R-0'}}})))});
+const a=snapshot(parseReport(closed,now),parseFeed(mk('RC','RC'),now));
+assert.equal(a.East.blocked,true);
+assert.equal(a.West.blocked,true);
+assert.equal(a.East.chains.length,1);
+const same=snapshot(parseReport(closed,now),parseFeed(mk('RC','RC'),now),a);
+assert.deepEqual(changes(a,same),[]);
+const conflict=snapshot(parseReport(open,now),parseFeed(mk('RC','RC'),now),a);
+assert.equal(conflict.East.blocked,true);
+assert.ok(!changes(a,conflict).some(x=>x.includes('no longer')));
+const partial=snapshot(parseReport(open,now),parseFeed(mk('R-2','RC'),now),a);
+assert.equal(partial.East.blocked,false);
+assert.equal(partial.West.blocked,true);
+assert.ok(changes(a,partial).some(x=>x.includes('Eastbound I-80: both')));
+const all=snapshot(parseReport(open,now),parseFeed(mk(),now),a);
+assert.ok(changes(a,all).some(x=>x.includes('Westbound I-80: both')));
+assert.throws(()=>parseReport(open,new Date('2026-12-27T06:00:00Z')),/Stale/);
+assert.throws(()=>parseFeed({data:[]},now),/Incomplete/);
+const missing=mk();missing.data.pop();assert.throws(()=>snapshot(parseReport(open,now),parseFeed(missing,now),a),/missing/);
+const unknown=heading+'Road status is unavailable.'+end;
+assert.throws(()=>snapshot(parseReport(unknown,now),parseFeed(mk(),now),a),/unknown/);
+assert.deepEqual(changes(null,a),[]);
+console.log('PASS: seed, quiet unchanged, conflict, partial reopening, both reopenings, stale data, missing points, unknown wording');
+if(process.argv.length>3){
+ const report=readFileSync(process.argv[2],'utf8'),feed=JSON.parse(readFileSync(process.argv[3],'utf8'));
+ const s=snapshot(parseReport(report,now),parseFeed(feed,now));
+ console.log('Live-source sample:',JSON.stringify(Object.fromEntries(['East','West'].map(d=>[d,{blocked:s[d].blocked,text:s[d].textBlocks,chain:s[d].chains,points:s[d].pointBlocks.map(p=>p.place)}])),null,2));
+}
