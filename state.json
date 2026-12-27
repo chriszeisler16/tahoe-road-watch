@@ -1,6 +1,6 @@
 {
-  "reportStamp": "2026-12-27 10:22:00",
-  "feedStamp": "2026-12-27 10:21:02",
+  "reportStamp": "2026-12-27 11:12:00",
+  "feedStamp": "2026-12-27 11:11:03",
   "East": {
     "blocked": false,
     "textBlocks": [],
@@ -25,28 +25,8 @@
         "status": "R-2"
       },
       {
-        "id": "3-NEV-80-R058.99-E-187",
-        "place": "Yuba Gap",
-        "status": "R-2"
-      },
-      {
-        "id": "3-PLA-80-54.7-E-186",
-        "place": "Nyack",
-        "status": "R-2"
-      },
-      {
         "id": "3-PLA-80-69.22-E-190",
         "place": "Kingvale",
-        "status": "R-2"
-      },
-      {
-        "id": "3-PLA-80-R063.3-E-188",
-        "place": "Cisco Grove",
-        "status": "R-2"
-      },
-      {
-        "id": "3-PLA-80-R064.5R-E-189",
-        "place": "Rainbow",
         "status": "R-2"
       }
     ],
@@ -100,12 +80,12 @@
       {
         "id": "3-NEV-80-R058.99-E-187",
         "place": "Yuba Gap",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-NEV-80-R058.99-E-187a",
         "place": "Yuba Gap",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-26.07-E-179",
@@ -120,7 +100,7 @@
       {
         "id": "3-PLA-80-26.07-E-179b",
         "place": "Applegate",
-        "status": "TTSD"
+        "status": "TS"
       },
       {
         "id": "3-PLA-80-26.07-E-179c",
@@ -190,12 +170,12 @@
       {
         "id": "3-PLA-80-54.7-E-186",
         "place": "Nyack",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-54.7-E-186a",
         "place": "Nyack",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-69.22-E-190",
@@ -210,22 +190,22 @@
       {
         "id": "3-PLA-80-R063.3-E-188",
         "place": "Cisco Grove",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-R063.3-E-188a",
         "place": "Cisco Grove",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-R064.5R-E-189",
         "place": "Rainbow",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-R064.5R-E-189a",
         "place": "Rainbow",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-WAS-80-2.84-E-195",
@@ -235,13 +215,11 @@
     ]
   },
   "West": {
-    "blocked": true,
-    "textBlocks": [
-      "Is closed to westbound single drive axle tractor-semitrailers towing double trailers at 5 mi west of Reno /at Mogul/ (Washoe Co) - Due to snow - Single drive axle tractor-semitrailers towing double trailers are advised to use an alternate route"
-    ],
+    "blocked": false,
+    "textBlocks": [],
     "pointBlocks": [],
     "chains": [
-      "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from Hirschdale Rd /in Truckee/ to Nyack (Placer Co)"
+      "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from Hirschdale Rd /in Truckee/ to 4.7 mi west of Kingvale (Placer Co)"
     ],
     "restricted": [
       {
@@ -260,33 +238,13 @@
         "status": "R-2"
       },
       {
-        "id": "3-NEV-80-27.13-W-197",
-        "place": "Floriston On-ramp",
-        "status": "R-2"
-      },
-      {
         "id": "3-NEV-80-R009.68L-W-201",
         "place": "DLI (Donner Lake Interchange)",
         "status": "R-2"
       },
       {
-        "id": "3-NEV-80-R061.54L-W-250",
-        "place": "Eagle Lakes",
-        "status": "R-2"
-      },
-      {
-        "id": "3-PLA-80-54.55-W-205",
-        "place": "Nyack",
-        "status": "R-2"
-      },
-      {
         "id": "3-PLA-80-69.01-W-202",
         "place": "Kingvale",
-        "status": "R-2"
-      },
-      {
-        "id": "3-PLA-80-R063.148-W-204",
-        "place": "Cisco Grove",
         "status": "R-2"
       },
       {
@@ -340,12 +298,12 @@
       {
         "id": "3-NEV-80-27.13-W-197",
         "place": "Floriston On-ramp",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-NEV-80-27.13-W-197a",
         "place": "Floriston On-ramp",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-NEV-80-R009.68L-W-201",
@@ -360,12 +318,12 @@
       {
         "id": "3-NEV-80-R061.54L-W-250",
         "place": "Eagle Lakes",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-NEV-80-R061.54L-W-250a",
         "place": "Eagle Lakes",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-33.19-W-210",
@@ -410,12 +368,12 @@
       {
         "id": "3-PLA-80-54.55-W-205",
         "place": "Nyack",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-54.55-W-205a",
         "place": "Nyack",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-69.01-W-202",
@@ -445,12 +403,12 @@
       {
         "id": "3-PLA-80-R063.148-W-204",
         "place": "Cisco Grove",
-        "status": "R-2"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-R063.148-W-204a",
         "place": "Cisco Grove",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-R066.66-W-203",
@@ -475,7 +433,7 @@
       {
         "id": "3-WAS-80-1-W-196b",
         "place": "CA / NV Stateline - Gold Ranch",
-        "status": "MAX"
+        "status": "R-0"
       },
       {
         "id": "3-WAS-80-1-W-196c",
@@ -495,7 +453,7 @@
       {
         "id": "3-WAS-80-6.2-W-264b",
         "place": "Mogul",
-        "status": "TTSD"
+        "status": "TS"
       },
       {
         "id": "3-WAS-80-6.2-W-264c",
@@ -509,11 +467,6 @@
       "dispatch": "Truckee",
       "text": "CLOSURE-Closure of a Road Truckee I80 W / Scales Dec 27 2026 9:51AM",
       "key": "closure-closure of a road truckee i80 w / scales"
-    },
-    {
-      "dispatch": "Sacramento",
-      "text": "1183-Trfc Collision-Unkn Inj Auburn I80 E / Jeo Applegate Rd Dec 27 2026 9:45AM",
-      "key": "1183-trfc collision-unkn inj auburn i80 e / jeo applegate rd"
     }
   ]
 }
