@@ -1,6 +1,6 @@
 {
-  "reportStamp": "2026-12-27 12:21:00",
-  "feedStamp": "2026-12-27 12:19:02",
+  "reportStamp": "2026-12-27 12:58:00",
+  "feedStamp": "2026-12-27 12:57:02",
   "East": {
     "blocked": false,
     "textBlocks": [],
@@ -77,7 +77,7 @@
       {
         "id": "3-PLA-80-26.07-E-179b",
         "place": "Applegate",
-        "status": "TS"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-26.07-E-179c",
@@ -397,7 +397,7 @@
       {
         "id": "3-WAS-80-6.2-W-264b",
         "place": "Mogul",
-        "status": "TS"
+        "status": "R-0"
       },
       {
         "id": "3-WAS-80-6.2-W-264c",
