@@ -1,6 +1,6 @@
 {
-  "reportStamp": "2026-12-27 03:16:00",
-  "feedStamp": "2026-12-27 03:14:01",
+  "reportStamp": "2026-12-27 03:54:00",
+  "feedStamp": "2026-12-27 03:53:02",
   "East": {
     "blocked": false,
     "textBlocks": [],
@@ -524,11 +524,5 @@
       }
     ]
   },
-  "chp": [
-    {
-      "dispatch": "Sacramento",
-      "text": "1183-Trfc Collision-Unkn Inj North Sac I80 E / Auburn Blvd Ofr Dec 27 2026 1:29AM",
-      "key": "1183-trfc collision-unkn inj north sac i80 e / auburn blvd ofr"
-    }
-  ]
+  "chp": []
 }
