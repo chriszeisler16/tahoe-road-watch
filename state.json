@@ -1,25 +1,12 @@
 {
-  "reportStamp": "2026-12-27 00:30:00",
-  "feedStamp": "2026-12-27 00:28:02",
+  "reportStamp": "2026-12-27 01:57:00",
+  "feedStamp": "2026-12-27 01:55:02",
   "East": {
-    "blocked": true,
-    "textBlocks": [
-      "Is closed to eastbound traffic at Colfax (Placer Co) - Due to spinouts"
-    ],
-    "pointBlocks": [
-      {
-        "id": "3-PLA-80-33.19-E-180",
-        "place": "Colfax",
-        "status": "RC"
-      },
-      {
-        "id": "3-PLA-80-54.7-E-186a",
-        "place": "Nyack",
-        "status": "RC"
-      }
-    ],
+    "blocked": false,
+    "textBlocks": [],
+    "pointBlocks": [],
     "chains": [
-      "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from 2.1 mi east of Baxter (Placer Co) to the Nevada State line (Nevada Co)"
+      "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from Nyack (Placer Co) to the Nevada State line (Nevada Co)"
     ],
     "restricted": [
       {
@@ -148,7 +135,7 @@
       {
         "id": "3-PLA-80-26.07-E-179b",
         "place": "Applegate",
-        "status": "TTA"
+        "status": "TTSD"
       },
       {
         "id": "3-PLA-80-26.07-E-179c",
@@ -158,7 +145,7 @@
       {
         "id": "3-PLA-80-33.19-E-180",
         "place": "Colfax",
-        "status": "RC"
+        "status": "R-0"
       },
       {
         "id": "3-PLA-80-33.19-E-180a",
@@ -223,7 +210,7 @@
       {
         "id": "3-PLA-80-54.7-E-186a",
         "place": "Nyack",
-        "status": "RC"
+        "status": "MAX"
       },
       {
         "id": "3-PLA-80-69.22-E-190",
@@ -265,9 +252,7 @@
   "West": {
     "blocked": true,
     "textBlocks": [
-      "Is closed to westbound single drive axle tractor-semitrailers towing double trailers at 5 mi west of Reno /at Mogul/ (Washoe Co) - Due to snow - Single drive axle tractor-semitrailers towing double trailers are advised to use an alternate route",
-      "Is closed to westbound traffic at the Nevada State Line - Due to spinouts",
-      "Is closed to westbound traffic in Truckee (Nevada Co) - Due to spinouts"
+      "Is closed to westbound single drive axle tractor-semitrailers towing double trailers at 5 mi west of Reno /at Mogul/ (Washoe Co) - Due to snow - Single drive axle tractor-semitrailers towing double trailers are advised to use an alternate route"
     ],
     "pointBlocks": [],
     "chains": [
@@ -542,8 +527,8 @@
   "chp": [
     {
       "dispatch": "Sacramento",
-      "text": "1183-Trfc Collision-Unkn Inj North Sac TRUXEL RD S ONR / I80 E Dec 27 2026 12:16AM",
-      "key": "1183-trfc collision-unkn inj north sac truxel rd s onr / i80 e"
+      "text": "1183-Trfc Collision-Unkn Inj North Sac I80 E / Auburn Blvd Ofr Dec 27 2026 1:29AM",
+      "key": "1183-trfc collision-unkn inj north sac i80 e / auburn blvd ofr"
     }
   ]
 }
