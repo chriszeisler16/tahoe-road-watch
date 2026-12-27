@@ -5,11 +5,14 @@ on:
     - cron: '7,22,37,52 * * * *'
 permissions:
   contents: write
+  pages: write
+  id-token: write
 concurrency:
   group: tahoe-public-conditions
   cancel-in-progress: false
 jobs:
   refresh:
+    environment: github-pages
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -33,3 +36,10 @@ jobs:
           git add index.html conditions.json cache.gz .nojekyll
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Refresh public Tahoe conditions'
           git push origin HEAD:refs/heads/tripdesk-pages
+      - name: Stage only the public dashboard
+        run: mkdir public && cp site/index.html site/conditions.json public/
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+          retention-days: 1
+      - uses: actions/deploy-pages@v5
