@@ -1,4 +1,4 @@
-// I-80 road-change notifier. Cloudflare Worker, D1, ntfy.
+// I-80 road-change notifier. Cloudflare Worker, D1, Pushover.
 export const ROADS='https://roads.dot.ca.gov/?roadnumber=I-80';
 export const FEED='https://cwwp2.dot.ca.gov/data/d3/cc/ccStatusD03.json';
 const dirs=['East','West'];
@@ -123,7 +123,21 @@ async function fetchOK(url,opts={}){
   if(!r.ok)throw Error('HTTP '+r.status+' for '+new URL(url).hostname);
   return r;
 }
-async function push(env,title,message){
+export async function push(env,title,message){
+  const token=env.PUSHOVER_APP_TOKEN?.trim();
+  const user=env.PUSHOVER_USER_KEY?.trim();
+  // Keep the existing route during provisioning. Never double-send on timeout.
+  if(token && user){
+    const body=new URLSearchParams({
+      token,user,title:title.slice(0,250),priority:'1',
+      message:message.length>1024?message.slice(0,1023)+'…':message,
+      url:ROADS,url_title:'Check Caltrans I-80'
+    });
+    const response=await fetchOK('https://api.pushover.net/1/messages.json',{method:'POST',body});
+    if((await response.json()).status!==1)throw Error('Pushover rejected the alert');
+    return;
+  }
+  if(token || user)console.warn('Incomplete Pushover configuration; using ntfy');
   if(!/^[A-Za-z0-9_-]{20,64}$/.test(env.NTFY_TOPIC||''))throw Error('Configure a random NTFY_TOPIC secret (20–64 chars)');
   const headers={'Content-Type':'application/json'};
   if(env.NTFY_TOKEN)headers.Authorization='Bearer '+env.NTFY_TOKEN;
